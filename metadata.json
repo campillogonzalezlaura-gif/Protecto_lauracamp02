@@ -1,0 +1,5 @@
+{
+  "name": "Correos Express Status Bot",
+  "description": "Asistente virtual experto para la consulta del estado de envíos de Correos Express.",
+  "requestFramePermissions": []
+}
